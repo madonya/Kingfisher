@@ -36,7 +36,7 @@ public struct NetworkMetrics: Sendable {
     public let retrieveImageDuration: TimeInterval?
 
     /// The total time from request start to completion (including redirects).
-    public let totalRequestDuration: TimeInterval
+//    public let totalRequestDuration: TimeInterval
 
     /// The time it took to perform DNS lookup.
     public let domainLookupDuration: TimeInterval?
@@ -85,7 +85,7 @@ public struct NetworkMetrics: Sendable {
         self.retrieveImageDuration = Self.calculateRetrieveImageDuration(from: successfulTransaction)
         
         // Calculate the total request duration from the task interval
-        self.totalRequestDuration = urlMetrics.taskInterval.duration
+//        self.totalRequestDuration = urlMetrics.taskInterval.duration
         
         // Calculate timing metrics from the successful transaction
         self.domainLookupDuration = Self.calculateDomainLookupDuration(from: successfulTransaction)
